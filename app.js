@@ -50,7 +50,7 @@
     $("sheetsGrid").innerHTML = CFG.sheetsOs.map((s, idx) => {
       const hasUrl = Boolean(s.url && s.url.trim());
       const action = hasUrl
-        ? `<a class="btn btn-primary btn-sm" href="${s.url}" target="_blank" rel="noopener noreferrer">${s.ctaLabel || "Get on Gumroad &rarr;"}</a>`
+        ? `<a class="btn btn-primary btn-sm" data-gumroad-track="${s.id || "sheet"}" href="${s.url}" target="_blank" rel="noopener noreferrer">${s.ctaLabel || "Type 0 for Free Lite &rarr;"}</a>`
         : `<button type="button" class="btn btn-primary btn-sm" data-preview-type="sheets" data-preview-idx="${idx}">Preview Inside (Free Lite)</button>`;
       return `
         <article class="hub-card" data-cat="sheets" data-search="${(s.title + " " + s.summary + " " + s.tags).toLowerCase()}">
@@ -76,7 +76,7 @@
       }
       if (hasUrl) {
         const cls = hasEdge ? "btn btn-sm" : "btn btn-primary btn-sm";
-        buttons.push(`<a class="${cls}" href="${e.url}" target="_blank" rel="noopener noreferrer">${e.ctaLabel || "Pro License ($15) &rarr;"}</a>`);
+        buttons.push(`<a class="${cls}" data-gumroad-track="${e.id || "ext-pro"}" href="${e.url}" target="_blank" rel="noopener noreferrer">${e.ctaLabel || "Pro License ($15) &rarr;"}</a>`);
       }
       const action = buttons.length
         ? buttons.join("")
@@ -104,7 +104,7 @@
             <ul class="hub-bullets">${b.modules.map((m) => `<li>${m}</li>`).join("")}</ul>
           </div>
           <div class="hub-card-actions">
-            <a class="btn btn-primary btn-sm" href="${b.url}" target="_blank" rel="noopener noreferrer">${b.ctaLabel || "Get Bundle &rarr;"}</a>
+            <a class="btn btn-primary btn-sm" data-gumroad-track="${b.id || "bundle"}" href="${b.url}" target="_blank" rel="noopener noreferrer">${b.ctaLabel || "Get Bundle &rarr;"}</a>
           </div>
         </article>
       `).join("");
@@ -130,6 +130,22 @@
           window.goatcounter.count({
             path: "click/" + site + "/edge-" + extId,
             title: "Edge Store click: " + extId,
+            event: true
+          });
+        }
+      }, true);
+    }
+
+    if (!window.__gumroadTrackBound) {
+      window.__gumroadTrackBound = true;
+      document.addEventListener("click", (ev) => {
+        const a = ev.target && ev.target.closest ? ev.target.closest("a[data-gumroad-track]") : null;
+        if (!a) return;
+        const gid = a.getAttribute("data-gumroad-track") || "gumroad";
+        if (window.goatcounter && typeof window.goatcounter.count === "function") {
+          window.goatcounter.count({
+            path: "click/hub/gumroad-" + gid,
+            title: "Hub Gumroad click: " + gid,
             event: true
           });
         }

@@ -232,3 +232,65 @@ a[href], button:not(:disabled) { cursor: pointer; }
   border-color: var(--accent);
   color: var(--accent);
 }
+
+
+/* --- 2026 CRO Upgrade: Optional Free Lite Quick-Access Strip --- */
+.lite-strip-box {
+  margin-top: 1.15rem;
+  padding: 0.95rem 1.1rem;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent-emerald, #0f766e);
+  border-radius: 10px;
+  background: var(--surface, #fff);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+}
+.lite-strip-copy {
+  flex: 1 1 300px;
+  min-width: 0;
+}
+.lite-kicker {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--accent-emerald, #0f766e);
+  margin-bottom: 0.2rem;
+}
+.lite-strip-copy strong {
+  display: block;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+.lite-strip-copy code {
+  padding: 0.05rem 0.35rem;
+  border-radius: 4px;
+  background: rgba(15, 118, 110, 0.12);
+  color: var(--accent-emerald, #0f766e);
+  font-weight: 700;
+}
+.lite-strip-copy p {
+  margin: 0.2rem 0 0;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+.lite-strip-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+}
+@media (max-width: 520px) {
+  .lite-strip-actions {
+    width: 100%;
+  }
+  .lite-strip-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

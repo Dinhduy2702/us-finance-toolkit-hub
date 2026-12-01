@@ -83,11 +83,11 @@ window.HUB_CONFIG = {
     },
     {
       id: "propyield",
-      badge: "3 Tools · Zero Paywall",
+      badge: "3 Interactive Tools",
       category: "web",
       tags: "rent vs buy rental property cash flow cap rate dscr brrrr refinance real estate",
       title: "PropYield US — Rent vs. Buy, Rental & BRRRR Analyzer",
-      summary: "100% free alternative to paywalled real estate analyzers: Rent vs. Buy with S&P 500 opportunity cost, Rental NOI/DSCR + Reverse Max Offer Price, and BRRRR 75% LTV Refi.",
+      summary: "Free browser-based real estate analyzer: Rent vs. Buy with S&P 500 opportunity cost, Rental NOI/DSCR + Reverse Max Offer Price, and BRRRR 75% LTV Refi.",
       highlights: [
         "Rent vs. Buy break-even including 6% selling fees & investment returns",
         "Rental underwriting (Cap Rate, CoC, DSCR >= 1.25x) + Max Offer Price",
@@ -160,8 +160,8 @@ window.HUB_CONFIG = {
       tags: "personal finance wealth budget net worth fire 50/30/20 google sheets gumroad",
       title: "US Personal Finance & Wealth OS (2026 Edition)",
       summary: "All-in-one 50/30/20 paycheck budget, monthly debt snowball tracker, live FIRE countdown, and automated net worth dashboard in Google Sheets + Apps Script.",
-      ctaLabel: "Get Free Lite / $19 Full &rarr;",
-      url: "https://897833387907.gumroad.com/l/us-personal-finance-wealth-os-2026",
+      ctaLabel: "Type 0 for Free Lite ($0 / $19) &rarr;",
+      url: "https://897833387907.gumroad.com/l/us-personal-finance-wealth-os-2026?utm_source=web&utm_medium=hub&utm_campaign=sp08-sheets-card",
       modules: [
         "50-State Paycheck & 50/30/20 Monthly Cash-Flow Allocator",
         "Automated Debt Snowball & Avalanche Payoff Rollover Tracker",
@@ -176,8 +176,8 @@ window.HUB_CONFIG = {
       tags: "freelancer 1099 tax os schedule c quarterly irs s-corp bookkeeping gumroad",
       title: "US Freelancer 1099 Tax & P&L OS (2026 Edition)",
       summary: "Schedule C expense ledger, $0.70/mi business mileage log, IRS 1040-ES quarterly tax vault, and S-Corp break-even profit monitor + Apps Script.",
-      ctaLabel: "Get Free Lite / $24 Full &rarr;",
-      url: "https://897833387907.gumroad.com/l/us-freelancer-1099-tax-pnl-os-2026",
+      ctaLabel: "Type 0 for Free Lite ($0 / $24) &rarr;",
+      url: "https://897833387907.gumroad.com/l/us-freelancer-1099-tax-pnl-os-2026?utm_source=web&utm_medium=hub&utm_campaign=sp08-sheets-card",
       modules: [
         "Client Invoice & Schedule C Business Write-Off Ledger",
         "Automated 2026 IRS 1040-ES Quarterly Tax Vault (Apr/Jun/Sep/Jan)",
@@ -192,8 +192,8 @@ window.HUB_CONFIG = {
       tags: "real estate brrrr rental property deal tracker schedule e landlord gumroad",
       title: "US Rental Property Schedule E & BRRRR OS (2026 Edition)",
       summary: "Compare up to 20 rental properties side by side, track BRRRR rehab budgets, 75% LTV refi, DSCR ratios, CapEx vault, and Schedule E landlord expenses.",
-      ctaLabel: "Get Free Lite / $24 Full &rarr;",
-      url: "https://897833387907.gumroad.com/l/us-rental-property-schedule-e-brrrr-os-2026",
+      ctaLabel: "Type 0 for Free Lite ($0 / $24) &rarr;",
+      url: "https://897833387907.gumroad.com/l/us-rental-property-schedule-e-brrrr-os-2026?utm_source=web&utm_medium=hub&utm_campaign=sp08-sheets-card",
       modules: [
         "Multi-Property Deal Pipeline (Cap Rate, CoC, DSCR & 1% Rule Scoring)",
         "BRRRR Rehab Budget vs. Actual Variance & 75% LTV Refi Calculator",
@@ -208,8 +208,8 @@ window.HUB_CONFIG = {
       tags: "youtube creator faceless channel empire os dashboard apps script gumroad",
       title: "YouTube & Faceless Channel Empire OS (2026 Edition)",
       summary: "Production pipeline, RPM/revenue analytics, Shorts-to-Long tracking, and automated Apps Script workflows for multi-channel creators.",
-      ctaLabel: "Get Free Lite / $19 Full &rarr;",
-      url: "https://897833387907.gumroad.com/l/youtube-empire-os-2026",
+      ctaLabel: "Type 0 for Free Lite ($0 / $19) &rarr;",
+      url: "https://897833387907.gumroad.com/l/youtube-empire-os-2026?utm_source=web&utm_medium=hub&utm_campaign=sp08-sheets-card",
       modules: [
         "Multi-Channel Production Kanban & Upload Calendar",
         "RPM, Sponsorship & Affiliate Revenue Rollup Dashboard",
@@ -228,7 +228,7 @@ window.HUB_CONFIG = {
       edgeLabel: "Install Free on Edge &rarr;",
       edgeUrl: "https://microsoftedge.microsoft.com/addons/detail/hpbkeciaohkgkjdpcfffjcedfdekfnio",
       ctaLabel: "Pro License ($15) &rarr;",
-      url: "https://897833387907.gumroad.com/l/sheetsnap-yt-transcript-pro",
+      url: "https://897833387907.gumroad.com/l/sheetsnap-yt-transcript-pro?utm_source=web&utm_medium=hub&utm_campaign=sp08-ext-pro",
       modules: [
         "Detects HTML tables & YouTube transcripts automatically in 1 click",
         "Cleans currency symbols and exports clean CSV or clipboard TSV instantly",
@@ -245,7 +245,7 @@ window.HUB_CONFIG = {
       edgeLabel: "Install Free on Edge &rarr;",
       edgeUrl: "https://microsoftedge.microsoft.com/addons/detail/bpcolmcmahnbcifdahpboilbhdekanfl",
       ctaLabel: "Pro License ($15) &rarr;",
-      url: "https://897833387907.gumroad.com/l/tubepulse-yt-pro",
+      url: "https://897833387907.gumroad.com/l/tubepulse-yt-pro?utm_source=web&utm_medium=hub&utm_campaign=sp08-ext-pro",
       modules: [
         "Live YouTube Thumbnail Injector & Mobile 390px Readability Check on real feeds",
         "Extracts hidden video SEO tags and competitor keyword structures in 1 click",
@@ -262,7 +262,7 @@ window.HUB_CONFIG = {
       edgeLabel: "Install Free on Edge &rarr;",
       edgeUrl: "https://microsoftedge.microsoft.com/addons/detail/lopcoioabkocbihgmfncodgeblipagmd",
       ctaLabel: "Pro License ($15) &rarr;",
-      url: "https://897833387907.gumroad.com/l/billsnap-freelance-pro",
+      url: "https://897833387907.gumroad.com/l/billsnap-freelance-pro?utm_source=web&utm_medium=hub&utm_campaign=sp08-ext-pro",
       modules: [
         "1-click Local Freelance Timer with Live Toolbar Badge tracking active sessions",
         "Auto 1099 Tax Vault calculating quarterly set-aside amounts on every billable hour",
@@ -279,7 +279,7 @@ window.HUB_CONFIG = {
       title: "US Money & 1099 Tax Bundle 2026 ($29)",
       summary: "Includes FULL US Personal Finance & Wealth OS ($19) + FULL US Freelancer 1099 Tax & P&L OS ($24) — everything W-2 earners & solopreneurs need.",
       ctaLabel: "Get Bundle ($29 · Save $14) &rarr;",
-      url: "https://897833387907.gumroad.com/l/us-money-1099-tax-bundle-2026",
+      url: "https://897833387907.gumroad.com/l/us-money-1099-tax-bundle-2026?utm_source=web&utm_medium=hub&utm_campaign=sp08-bundle-card",
       modules: [
         "Full US Personal Finance & Wealth OS 2026 ($19 value)",
         "Full US Freelancer 1099 Tax & P&L OS 2026 ($24 value)",
@@ -294,7 +294,7 @@ window.HUB_CONFIG = {
       title: "YouTube Creator Power Bundle 2026 ($35)",
       summary: "Includes FULL YouTube Empire OS ($19) + SheetSnap Pro ($15) + TubePulse Pro ($15) with lifetime extension licenses.",
       ctaLabel: "Get Bundle ($35 · Save $14) &rarr;",
-      url: "https://897833387907.gumroad.com/l/youtube-creator-power-bundle-2026",
+      url: "https://897833387907.gumroad.com/l/youtube-creator-power-bundle-2026?utm_source=web&utm_medium=hub&utm_campaign=sp08-bundle-card",
       modules: [
         "Full YouTube & Faceless Channel Empire OS 2026 ($19 value)",
         "SheetSnap Pro + TubePulse Pro MV3 Extensions ($30 combined value)",
@@ -309,7 +309,7 @@ window.HUB_CONFIG = {
       title: "Creator & Wealth Mega-Bundle 2026 ($39)",
       summary: "Includes FULL YouTube Empire OS ($19) + FULL US Personal Finance & Wealth OS ($19) + SheetSnap Pro ($15) — build revenue and compound wealth.",
       ctaLabel: "Get Mega-Bundle ($39 · Save $14) &rarr;",
-      url: "https://897833387907.gumroad.com/l/creator-wealth-mega-bundle-2026",
+      url: "https://897833387907.gumroad.com/l/creator-wealth-mega-bundle-2026?utm_source=web&utm_medium=hub&utm_campaign=sp08-bundle-card",
       modules: [
         "Full YouTube & Faceless Channel Empire OS 2026 ($19 value)",
         "Full US Personal Finance & Wealth OS 2026 ($19 value)",
