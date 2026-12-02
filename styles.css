@@ -306,3 +306,32 @@ a.btn {
   align-items: center;
   justify-content: center;
 }
+
+
+/* --- V70 CRO Upgrade: 3 LIVE Firefox AMO Row inside Free Lite Strip --- */
+.lite-strip-box .amo-mini-row {
+  flex: 1 0 100%;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.65rem;
+  padding-top: 0.55rem;
+  border-top: 1px dashed var(--border);
+  font-size: 0.78rem;
+}
+.amo-mini-label {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+.amo-mini-link {
+  color: var(--accent-emerald, #0f766e);
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0.18rem 0.48rem;
+  border-radius: 6px;
+  background: rgba(15, 118, 110, 0.08);
+}
+.amo-mini-link:hover {
+  text-decoration: underline;
+  background: rgba(15, 118, 110, 0.15);
+}
