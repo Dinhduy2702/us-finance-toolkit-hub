@@ -220,53 +220,59 @@ window.HUB_CONFIG = {
   extensions: [
     {
       id: "ext-sheetsnap",
-      badge: "Free on Edge Store · $15 Pro",
+      badge: "Free on Edge & Firefox · $15 Pro",
       category: "extensions",
-      tags: "sheetsnap extension edge store google sheets table clip csv export youtube transcript pro",
+      tags: "sheetsnap extension edge firefox store google sheets table clip csv export youtube transcript pro",
       title: "SheetSnap — 1-Click Web Table & YT Transcript Clipper",
-      summary: "Capture financial tables, mortgage rate sheets, or YouTube transcripts straight into clean CSV / Google Sheets. Free on Microsoft Edge Add-ons Store, optional $15 Pro lifetime license.",
+      summary: "Capture financial tables, mortgage rate sheets, or YouTube transcripts straight into clean CSV / Google Sheets. Free on Microsoft Edge & Firefox Add-ons Stores, optional $15 Pro lifetime license.",
       edgeLabel: "Install Free on Edge &rarr;",
       edgeUrl: "https://microsoftedge.microsoft.com/addons/detail/hpbkeciaohkgkjdpcfffjcedfdekfnio",
+      firefoxLabel: "Install Free on Firefox &rarr;",
+      firefoxUrl: "https://addons.mozilla.org/en-US/firefox/addon/sheetsnap-csv-yt/",
       ctaLabel: "Pro License ($15) &rarr;",
       url: "https://897833387907.gumroad.com/l/sheetsnap-yt-transcript-pro?utm_source=web&utm_medium=hub&utm_campaign=sp08-ext-pro",
       modules: [
         "Detects HTML tables & YouTube transcripts automatically in 1 click",
         "Cleans currency symbols and exports clean CSV or clipboard TSV instantly",
-        "100% local MV3 Microsoft Edge extension — Free on Edge Store · $15 Pro Lifetime"
+        "100% local MV3 Edge & Firefox extension — Free on Store · $15 Pro Lifetime"
       ]
     },
     {
       id: "ext-tubepulse",
-      badge: "Free on Edge Store · $15 Pro",
+      badge: "Free on Edge & Firefox · $15 Pro",
       category: "extensions",
-      tags: "tubepulse extension edge store youtube thumbnail injector mobile 390px readability hidden seo tags rpm estimator pro",
+      tags: "tubepulse extension edge firefox store youtube thumbnail injector mobile 390px readability hidden seo tags rpm estimator pro",
       title: "TubePulse — YouTube Thumbnail Injector & 8-Niche US RPM",
-      summary: "YouTube Thumbnail Injector, Mobile 390px Readability Check, Hidden SEO Tags & 8-Niche US RPM Estimator directly inside Microsoft Edge (Firefox coming soon).",
+      summary: "YouTube Thumbnail Injector, Mobile 390px Readability Check, Hidden SEO Tags & 8-Niche US RPM Estimator directly inside Microsoft Edge & Firefox.",
       edgeLabel: "Install Free on Edge &rarr;",
       edgeUrl: "https://microsoftedge.microsoft.com/addons/detail/bpcolmcmahnbcifdahpboilbhdekanfl",
+      firefoxLabel: "Install Free on Firefox &rarr;",
+      firefoxUrl: "https://addons.mozilla.org/en-US/firefox/addon/tubepulse-yt-rpm/",
       ctaLabel: "Pro License ($15) &rarr;",
       url: "https://897833387907.gumroad.com/l/tubepulse-yt-pro?utm_source=web&utm_medium=hub&utm_campaign=sp08-ext-pro",
       modules: [
         "Live YouTube Thumbnail Injector & Mobile 390px Readability Check on real feeds",
         "Extracts hidden video SEO tags and competitor keyword structures in 1 click",
-        "Built-in 8-Niche US RPM & revenue estimator · Free on Edge Store · $15 Pro"
+        "Built-in 8-Niche US RPM & revenue estimator · Free on Edge & Firefox · $15 Pro"
       ]
     },
     {
       id: "ext-billsnap",
-      badge: "Free on Edge Store · $15 Pro",
+      badge: "Free on Edge & Firefox · $15 Pro",
       category: "extensions",
-      tags: "billsnap extension edge store freelance timer toolbar badge 1099 tax vault client invoice pdf schedule c csv pro",
+      tags: "billsnap extension edge firefox store freelance timer toolbar badge 1099 tax vault client invoice pdf schedule c csv pro",
       title: "BillSnap — Local Freelance Timer & 1099 Tax Vault",
-      summary: "Local Freelance Timer, Live Toolbar Badge, Auto 1099 Tax Vault & 1-Click Client Invoice PDF / Schedule C CSV — 100% private in Microsoft Edge.",
+      summary: "Local Freelance Timer, Live Toolbar Badge, Auto 1099 Tax Vault & 1-Click Client Invoice PDF / Schedule C CSV — 100% private in Microsoft Edge & Firefox.",
       edgeLabel: "Install Free on Edge &rarr;",
       edgeUrl: "https://microsoftedge.microsoft.com/addons/detail/lopcoioabkocbihgmfncodgeblipagmd",
+      firefoxLabel: "Install Free on Firefox &rarr;",
+      firefoxUrl: "https://addons.mozilla.org/en-US/firefox/addon/billsnap-1099-timer/",
       ctaLabel: "Pro License ($15) &rarr;",
       url: "https://897833387907.gumroad.com/l/billsnap-freelance-pro?utm_source=web&utm_medium=hub&utm_campaign=sp08-ext-pro",
       modules: [
         "1-click Local Freelance Timer with Live Toolbar Badge tracking active sessions",
         "Auto 1099 Tax Vault calculating quarterly set-aside amounts on every billable hour",
-        "1-Click Client Invoice PDF & Schedule C CSV export · Free on Edge Store · $15 Pro"
+        "1-Click Client Invoice PDF & Schedule C CSV export · Free on Edge & Firefox · $15 Pro"
       ]
     }
   ],

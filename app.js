@@ -67,6 +67,7 @@
 
     $("extensionsGrid").innerHTML = CFG.extensions.map((e, idx) => {
       const hasEdge = Boolean(e.edgeUrl && e.edgeUrl.trim());
+      const hasFirefox = Boolean(e.firefoxUrl && e.firefoxUrl.trim());
       const hasUrl = Boolean(e.url && e.url.trim());
       const buttons = [];
       if (hasEdge) {
@@ -74,8 +75,13 @@
         const edgeHref = `${e.edgeUrl}${sep}utm_source=us-finance-toolkit-hub&utm_medium=web&utm_campaign=hub_extensions&utm_content=${encodeURIComponent(e.id || "edge")}`;
         buttons.push(`<a class="btn btn-primary btn-sm" href="${edgeHref}" data-edge-track="${e.id || "edge"}" target="_blank" rel="noopener noreferrer">${e.edgeLabel || "Install Free on Edge &rarr;"}</a>`);
       }
+      if (hasFirefox) {
+        const sep = e.firefoxUrl.includes("?") ? "&" : "?";
+        const ffHref = `${e.firefoxUrl}${sep}utm_source=us-finance-toolkit-hub&utm_medium=web&utm_campaign=hub_extensions&utm_content=${encodeURIComponent((e.id || "ext") + "_firefox")}`;
+        buttons.push(`<a class="btn btn-sm" href="${ffHref}" data-firefox-track="${e.id || "firefox"}" target="_blank" rel="noopener noreferrer">${e.firefoxLabel || "Install Free on Firefox &rarr;"}</a>`);
+      }
       if (hasUrl) {
-        const cls = hasEdge ? "btn btn-sm" : "btn btn-primary btn-sm";
+        const cls = (hasEdge || hasFirefox) ? "btn btn-sm" : "btn btn-primary btn-sm";
         buttons.push(`<a class="${cls}" data-gumroad-track="${e.id || "ext-pro"}" href="${e.url}" target="_blank" rel="noopener noreferrer">${e.ctaLabel || "Pro License ($15) &rarr;"}</a>`);
       }
       const action = buttons.length
