@@ -160,7 +160,7 @@ window.HUB_CONFIG = {
       tags: "personal finance wealth budget net worth fire 50/30/20 google sheets gumroad",
       title: "US Personal Finance & Wealth OS (2026 Edition)",
       summary: "All-in-one 50/30/20 paycheck budget, monthly debt snowball tracker, live FIRE countdown, and automated net worth dashboard in Google Sheets + Apps Script.",
-      ctaLabel: "Type 0 for Free Lite ($0 / $19) &rarr;",
+      ctaLabel: "Download Free 2026 Sheet ($0 / $19) &rarr;",
       url: "https://897833387907.gumroad.com/l/us-personal-finance-wealth-os-2026?utm_source=web&utm_medium=hub&utm_campaign=sp08-sheets-card",
       modules: [
         "50-State Paycheck & 50/30/20 Monthly Cash-Flow Allocator",
@@ -176,7 +176,7 @@ window.HUB_CONFIG = {
       tags: "freelancer 1099 tax os schedule c quarterly irs s-corp bookkeeping gumroad",
       title: "US Freelancer 1099 Tax & P&L OS (2026 Edition)",
       summary: "Schedule C expense ledger, $0.70/mi business mileage log, IRS 1040-ES quarterly tax vault, and S-Corp break-even profit monitor + Apps Script.",
-      ctaLabel: "Type 0 for Free Lite ($0 / $24) &rarr;",
+      ctaLabel: "Download Free 2026 Sheet ($0 / $24) &rarr;",
       url: "https://897833387907.gumroad.com/l/us-freelancer-1099-tax-pnl-os-2026?utm_source=web&utm_medium=hub&utm_campaign=sp08-sheets-card",
       modules: [
         "Client Invoice & Schedule C Business Write-Off Ledger",
@@ -192,7 +192,7 @@ window.HUB_CONFIG = {
       tags: "real estate brrrr rental property deal tracker schedule e landlord gumroad",
       title: "US Rental Property Schedule E & BRRRR OS (2026 Edition)",
       summary: "Compare up to 20 rental properties side by side, track BRRRR rehab budgets, 75% LTV refi, DSCR ratios, CapEx vault, and Schedule E landlord expenses.",
-      ctaLabel: "Type 0 for Free Lite ($0 / $24) &rarr;",
+      ctaLabel: "Download Free 2026 Sheet ($0 / $24) &rarr;",
       url: "https://897833387907.gumroad.com/l/us-rental-property-schedule-e-brrrr-os-2026?utm_source=web&utm_medium=hub&utm_campaign=sp08-sheets-card",
       modules: [
         "Multi-Property Deal Pipeline (Cap Rate, CoC, DSCR & 1% Rule Scoring)",
@@ -208,7 +208,7 @@ window.HUB_CONFIG = {
       tags: "youtube creator faceless channel empire os dashboard apps script gumroad",
       title: "YouTube & Faceless Channel Empire OS (2026 Edition)",
       summary: "Production pipeline, RPM/revenue analytics, Shorts-to-Long tracking, and automated Apps Script workflows for multi-channel creators.",
-      ctaLabel: "Type 0 for Free Lite ($0 / $19) &rarr;",
+      ctaLabel: "Download Free 2026 Sheet ($0 / $19) &rarr;",
       url: "https://897833387907.gumroad.com/l/youtube-empire-os-2026?utm_source=web&utm_medium=hub&utm_campaign=sp08-sheets-card",
       modules: [
         "Multi-Channel Production Kanban & Upload Calendar",
