@@ -175,7 +175,7 @@ window.HUB_CONFIG = {
       category: "sheets",
       tags: "freelancer 1099 tax os schedule c quarterly irs s-corp bookkeeping gumroad",
       title: "US Freelancer 1099 Tax & P&L OS (2026 Edition)",
-      summary: "Schedule C expense ledger, $0.70/mi business mileage log, IRS 1040-ES quarterly tax vault, and S-Corp break-even profit monitor + Apps Script.",
+      summary: "Schedule C expense ledger, 2026 IRS business mileage log ($0.725/mi H1 / $0.76/mi H2), IRS 1040-ES quarterly tax vault, and S-Corp break-even profit monitor + Apps Script.",
       ctaLabel: "Download Free 2026 Sheet ($0 / $24) &rarr;",
       url: "https://897833387907.gumroad.com/l/us-freelancer-1099-tax-pnl-os-2026?utm_source=web&utm_medium=hub&utm_campaign=sp08-sheets-card",
       modules: [
